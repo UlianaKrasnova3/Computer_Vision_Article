@@ -43,4 +43,4 @@
 * `*.ipynb` — код обучения моделей (YOLOv11s, RT-DETR-l), генерации перспективных искажений и оценки метрик в Google Colab.
 
 ## Набор данных
-В экспериментах использован набор данных *analog-meter-reading* (9 139 размеченных изображений: `train` — 6 396, `valid` — 1 829, `test` — 914).
+В экспериментах использован набор данных *analog-meter-reading* (9 139 размеченных изображений: `train` — 6 396, `valid` — 1 829, `test` — 914): https://universe.roboflow.com/analog-meter-reading/gauge-analog-tndze
